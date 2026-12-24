@@ -19,3 +19,4 @@ LINES=[
 ]
 # sound cues: (kind, line index, offset s, gain[, pan]); kinds: boom sting scratch water
 CUES=[('boom',6,-.3,.16),('sting',6,-.3,.05),('boom',13,-.1,.09),('water',7,-.1,.11,.4),('water',7,.9,.11,-.4),('water',7,1.9,.11,.4),('scratch',11,-.05,.07,.2)]
+MOOD='dark'
