@@ -7,7 +7,7 @@ LINES=[
 (1,"About six million years ago, this sea was cut off from the Atlantic.",0.4),
 (2,"The sun kept drinking. The water sank, and left behind vast, blinding salt flats.",0.45),
 (3,"Then, near today's Gibraltar, the ocean broke through.",0.5),
-(4,"Scientists estimate the flood carried hundreds of times more water than the Amazon River.",0.4),
+(4,"By some estimates, the flood carried hundreds of times more water than the Amazon River.",0.4),
 (5,"In their model, it hit seventy miles an hour.",0.45),
 (6,"At its peak, the sea may have risen more than thirty feet in a single day.",0.45),
 (7,"In Sicily, researchers mapped over three hundred ridges that look carved by that rushing water.",0.45),
