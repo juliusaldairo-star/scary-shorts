@@ -52,6 +52,7 @@ for i in range(nb+2):
         for s_ in(1,3): put(_tk,b0+s_*bt,.07,.2)
         for j in range(8): put(_sh,b0+j*bt/2,.035 if j%2 else .02,-.3)
 ru=int(1.6*sr);put(nr(bp(r.randn(ru),500,4000))*np.linspace(0,1,ru)**3,flood-1.6,.07)
+mus*=.45  # quieter music
 out+=mus
 for ch in((0,1) if MOOD=='dark' else ()):
     d=sum(np.sin(2*np.pi*f*(1+.0012*(ch-.5))*t+ch)*a for f,a in((55,.5),(55.6,.4),(82.4,.25),(110.7,.18),(116.5,.16),(164.9,.07)))
@@ -78,6 +79,7 @@ if MOOD=='dark': n=int((e-at(len(L)-2))*sr);x=np.linspace(0,1,n);add(nr(bp(r.ran
 else: add(chime(2.2),e,.16)
 env=np.convolve(np.abs(nr(v))[::48],np.ones(250)/250,'same');env=np.interp(np.arange(N),np.arange(len(env))*48,np.clip(env/.06,0,1))
 out-=mus*(.32*env)[:,None]
+out*=.8  # effects a touch lower
 m=out+.62*nr(v)[:,None]+.05*rev
 m*=np.clip((T['dur']-.6-t)/.06,0,1)[:,None]*np.minimum(1,t/.02)[:,None]
 sf.write(D+'/music.wav',mus,sr)
