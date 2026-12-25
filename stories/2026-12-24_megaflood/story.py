@@ -16,7 +16,7 @@ LINES=[
 (9,"came back in as little as two.",2.6),
 ]
 CUES=[('water',0,.3,.10),('boom',1,2.4,.09),('chime',2,2.0,.06),('boom',3,1.5,.22),('water',3,1.9,.14),('pop',4,1.6,.07),('water',5,.2,.12),('water',6,.6,.10),('pop',6,2.9,.07),('chime',7,1.6,.06),('pop',8,.4,.07),('pop',8,1.1,.07),('water',10,.1,.12)]
-MOOD='wonder'; VOICE='am_michael'; SPEED=1.0
+MOOD='wonder'; VOICE='af_heart'; SPEED=1.0
 # Pronunciation fix: say "Mediterranean" with a clear t instead of the default soft d
 from kokoro_onnx.tokenizer import Tokenizer as _T
 _p=_T.phonemize
