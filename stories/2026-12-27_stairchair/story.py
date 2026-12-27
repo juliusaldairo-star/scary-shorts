@@ -1,0 +1,30 @@
+MOOD='warm'; VOICE='af_heart'; SPEED=.92
+# scene, text, pause after (s)
+LINES=[
+(0,"Someone left a chair on our stairs, and it changed the whole building.",0.4),
+(1,"The elevator broke in December. And Rosa, who is eighty-two, lives on the fifth floor.",0.3),
+(2,"Every day, she climbed ninety steps. Alone.",0.5),
+(3,"Then one morning, there was a chair on the second floor. With a note.",0.25),
+(3,"For Rosa. Sit as long as you like.",0.5),
+(4,"The next day, the third floor had a chair too. And a lamp.",0.3),
+(5,"The fourth floor added a blanket, and a pot of tea.",0.45),
+(6,"And when Rosa sat down, doors began to open.",0.4),
+(7,"The student on two brought his homework.",0.3),
+(8,"The quiet man on four brought his chess board.",0.3),
+(8,"And behind him, I saw his kitchen table. One chair was missing.",0.7),
+(9,"In spring, they finally fixed the elevator.",0.3),
+(9,"Rosa looked inside. Then she turned around, and took the stairs.",0.5),
+(10,"It used to take her ten minutes to get home. Now it takes two hours.",0.35),
+(10,"Because now, home starts at the front door.",2.6),
+]
+CUES=[('chime',0,.1,.10),('pop',0,1.75,.09,-.3),('pop',0,2.03,.09,.3),('pop',0,2.31,.09,-.3),('pop',0,2.59,.09,.3),
+('clunk',1,.15,.16,-.3),('pop',1,1.75,.10),('chime',1,3.75,.07,.3),
+('step',2,.0,.16),('step',2,.55,.16),('step',2,1.1,.16),('step',2,1.65,.16),('step',2,2.2,.16),
+('clunk',3,.75,.12,-.2),('paper',3,2.75,.12),('paper',4,-.1,.12),
+('clunk',5,.85,.12),('switch',5,2.5,.22,.3),
+('paper',6,.75,.10),('clink',6,1.75,.10,.3),
+('door',7,1.25,.10,-.4),('door',7,1.65,.10,.4),('door',7,2.05,.10),
+('step',8,-.1,.12,.3),('step',8,.25,.12,.2),('pop',8,1.25,.10),('step',9,.1,.12),('step',9,.5,.12),('chime',10,2.2,.09),
+('ding',11,1.55,.12),('slide',11,1.7,.10),
+('step',12,2.1,.15,-.1),('step',12,2.45,.15,-.2),('step',12,2.8,.15,-.3),('step',12,3.15,.13,-.4),
+('pop',13,.5,.09),('pop',13,2.35,.11),('slide',14,.75,.07,.3),('ding',14,1.5,.08,.2)]
